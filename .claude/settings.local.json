@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(cargo check:*)",
+      "Bash(cargo build:*)",
+      "Bash(cargo test:*)",
+      "Bash(pip install:*)",
+      "Bash(python -m pytest:*)",
+      "Bash(timeout 5 cargo run:*)",
+      "Bash(python test_connection.py:*)",
+      "Bash(findstr:*)",
+      "Bash(powershell -Command \"Start-Process -FilePath ''target\\\\release\\\\nostr-relay.exe'' -NoNewWindow -RedirectStandardOutput ''relay_out.txt'' -RedirectStandardError ''relay_err.txt''\")",
+      "Bash(taskkill:*)",
+      "Bash(powershell:*)",
+      "Bash(dir:*)",
+      "Bash(timeout:*)",
+      "Bash(ls:*)",
+      "Bash(test:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)"
+    ]
+  }
+}

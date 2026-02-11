@@ -1,0 +1,259 @@
+[2m2026-02-10T06:40:21.090037Z[0m [32m INFO[0m [2mnostr_relay[0m[2m:[0m Starting Nostr relay on 127.0.0.1:8080
+[2m2026-02-10T06:40:21.102819Z[0m [32m INFO[0m [2mnostr_relay::worker::processor[0m[2m:[0m Processor started
+[2m2026-02-10T06:40:21.103056Z[0m [32m INFO[0m [2mnostr_relay::worker::broadcaster[0m[2m:[0m Broadcaster started
+[2m2026-02-10T06:40:21.106236Z[0m [32m INFO[0m [2mnostr_relay::net::listener[0m[2m:[0m Listening on 127.0.0.1:8080
+[2m2026-02-10T06:40:49.582407Z[0m [32m INFO[0m [2mnostr_relay::net::listener[0m[2m:[0m New connection from 127.0.0.1:53043
+[2m2026-02-10T06:40:49.594661Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Starting read loop for connection 1
+[2m2026-02-10T06:40:49.600042Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Connection 1 closed
+[2m2026-02-10T06:40:49.605587Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Read loop ended for connection 1
+[2m2026-02-10T06:40:49.605614Z[0m [34mDEBUG[0m [2mnostr_relay::net::connection[0m[2m:[0m Writer thread ended for conn 1
+[2m2026-02-10T06:40:49.625613Z[0m [32m INFO[0m [2mnostr_relay::net::listener[0m[2m:[0m New connection from 127.0.0.1:53046
+[2m2026-02-10T06:40:49.631236Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Starting read loop for connection 2
+[2m2026-02-10T06:40:49.636470Z[0m [34mDEBUG[0m [2mnostr_relay::worker::broadcaster[0m[2m:[0m Subscribe conn=2 sub_id=sub1
+[2m2026-02-10T06:40:49.646824Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Connection 2 closed
+[2m2026-02-10T06:40:49.656264Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Read loop ended for connection 2
+[2m2026-02-10T06:40:49.656281Z[0m [34mDEBUG[0m [2mnostr_relay::net::connection[0m[2m:[0m Writer thread ended for conn 2
+[2m2026-02-10T06:40:49.788107Z[0m [32m INFO[0m [2mnostr_relay::net::listener[0m[2m:[0m New connection from 127.0.0.1:53050
+[2m2026-02-10T06:40:49.794231Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Starting read loop for connection 3
+[2m2026-02-10T06:40:49.804394Z[0m [32m INFO[0m [2mnostr_relay::net::listener[0m[2m:[0m New connection from 127.0.0.1:53051
+[2m2026-02-10T06:40:49.810474Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Starting read loop for connection 4
+[2m2026-02-10T06:40:49.810648Z[0m [34mDEBUG[0m [2mnostr_relay::worker::broadcaster[0m[2m:[0m Subscribe conn=3 sub_id=sub1
+[2m2026-02-10T06:40:49.949215Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Connection 4 closed
+[2m2026-02-10T06:40:49.954763Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Read loop ended for connection 4
+[2m2026-02-10T06:40:49.954781Z[0m [34mDEBUG[0m [2mnostr_relay::net::connection[0m[2m:[0m Writer thread ended for conn 4
+[2m2026-02-10T06:40:49.966350Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Connection 3 closed
+[2m2026-02-10T06:40:49.971544Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Read loop ended for connection 3
+[2m2026-02-10T06:40:49.971571Z[0m [34mDEBUG[0m [2mnostr_relay::net::connection[0m[2m:[0m Writer thread ended for conn 3
+[2m2026-02-10T06:40:50.347710Z[0m [32m INFO[0m [2mnostr_relay::net::listener[0m[2m:[0m New connection from 127.0.0.1:53054
+[2m2026-02-10T06:40:50.358668Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Starting read loop for connection 5
+[2m2026-02-10T06:40:50.364212Z[0m [34mDEBUG[0m [2mnostr_relay::worker::broadcaster[0m[2m:[0m Subscribe conn=5 sub_id=sub
+[2m2026-02-10T06:40:50.466974Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Connection 5 closed
+[2m2026-02-10T06:40:50.472480Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Read loop ended for connection 5
+[2m2026-02-10T06:40:50.472517Z[0m [34mDEBUG[0m [2mnostr_relay::net::connection[0m[2m:[0m Writer thread ended for conn 5
+[2m2026-02-10T06:40:50.775591Z[0m [32m INFO[0m [2mnostr_relay::net::listener[0m[2m:[0m New connection from 127.0.0.1:53057
+[2m2026-02-10T06:40:50.784827Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Starting read loop for connection 6
+[2m2026-02-10T06:40:50.790149Z[0m [34mDEBUG[0m [2mnostr_relay::worker::broadcaster[0m[2m:[0m Subscribe conn=6 sub_id=sub
+[2m2026-02-10T06:40:50.919464Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Connection 6 closed
+[2m2026-02-10T06:40:50.925593Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Read loop ended for connection 6
+[2m2026-02-10T06:40:50.925720Z[0m [34mDEBUG[0m [2mnostr_relay::net::connection[0m[2m:[0m Writer thread ended for conn 6
+[2m2026-02-10T06:40:51.019095Z[0m [32m INFO[0m [2mnostr_relay::net::listener[0m[2m:[0m New connection from 127.0.0.1:53061
+[2m2026-02-10T06:40:51.025358Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Starting read loop for connection 7
+[2m2026-02-10T06:40:51.030791Z[0m [34mDEBUG[0m [2mnostr_relay::worker::broadcaster[0m[2m:[0m Subscribe conn=7 sub_id=sub1
+[2m2026-02-10T06:40:51.036572Z[0m [34mDEBUG[0m [2mnostr_relay::worker::broadcaster[0m[2m:[0m Unsubscribe conn=7 sub_id=sub1
+[2m2026-02-10T06:40:51.042166Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Connection 7 closed
+[2m2026-02-10T06:40:51.047477Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Read loop ended for connection 7
+[2m2026-02-10T06:40:51.047483Z[0m [34mDEBUG[0m [2mnostr_relay::net::connection[0m[2m:[0m Writer thread ended for conn 7
+[2m2026-02-10T06:40:51.067785Z[0m [32m INFO[0m [2mnostr_relay::net::listener[0m[2m:[0m New connection from 127.0.0.1:53064
+[2m2026-02-10T06:40:51.074499Z[0m [32m INFO[0m [2mnostr_relay::net::listener[0m[2m:[0m New connection from 127.0.0.1:53065
+[2m2026-02-10T06:40:51.074670Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Starting read loop for connection 8
+[2m2026-02-10T06:40:51.080411Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Starting read loop for connection 9
+[2m2026-02-10T06:40:51.085115Z[0m [34mDEBUG[0m [2mnostr_relay::worker::broadcaster[0m[2m:[0m Subscribe conn=8 sub_id=sub-0
+[2m2026-02-10T06:40:51.095232Z[0m [34mDEBUG[0m [2mnostr_relay::worker::broadcaster[0m[2m:[0m Subscribe conn=9 sub_id=sub-1
+[2m2026-02-10T06:40:51.667970Z[0m [32m INFO[0m [2mnostr_relay::net::listener[0m[2m:[0m New connection from 127.0.0.1:53066
+[2m2026-02-10T06:40:51.856120Z[0m [32m INFO[0m [2mnostr_relay::net::listener[0m[2m:[0m New connection from 127.0.0.1:53067
+[2m2026-02-10T06:40:51.856198Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Starting read loop for connection 10
+[2m2026-02-10T06:40:51.862123Z[0m [32m INFO[0m [2mnostr_relay::net::listener[0m[2m:[0m New connection from 127.0.0.1:53068
+[2m2026-02-10T06:40:51.862366Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Starting read loop for connection 11
+[2m2026-02-10T06:40:51.873339Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Starting read loop for connection 12
+[2m2026-02-10T06:40:51.976109Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Connection 10 closed
+[2m2026-02-10T06:40:51.981700Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Read loop ended for connection 10
+[2m2026-02-10T06:40:51.981723Z[0m [34mDEBUG[0m [2mnostr_relay::net::connection[0m[2m:[0m Writer thread ended for conn 10
+[2m2026-02-10T06:40:52.095742Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Connection 11 closed
+[2m2026-02-10T06:40:52.101418Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Read loop ended for connection 11
+[2m2026-02-10T06:40:52.101488Z[0m [34mDEBUG[0m [2mnostr_relay::net::connection[0m[2m:[0m Writer thread ended for conn 11
+[2m2026-02-10T06:40:52.198153Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Connection 12 closed
+[2m2026-02-10T06:40:52.203651Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Read loop ended for connection 12
+[2m2026-02-10T06:40:52.203664Z[0m [34mDEBUG[0m [2mnostr_relay::net::connection[0m[2m:[0m Writer thread ended for conn 12
+[2m2026-02-10T06:40:52.264770Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Connection 8 closed
+[2m2026-02-10T06:40:52.265038Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Connection 9 closed
+[2m2026-02-10T06:40:52.270204Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Read loop ended for connection 8
+[2m2026-02-10T06:40:52.270218Z[0m [34mDEBUG[0m [2mnostr_relay::net::connection[0m[2m:[0m Writer thread ended for conn 8
+[2m2026-02-10T06:40:52.275305Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Read loop ended for connection 9
+[2m2026-02-10T06:40:52.275314Z[0m [34mDEBUG[0m [2mnostr_relay::net::connection[0m[2m:[0m Writer thread ended for conn 9
+[2m2026-02-10T06:40:52.685230Z[0m [32m INFO[0m [2mnostr_relay::net::listener[0m[2m:[0m New connection from 127.0.0.1:53073
+[2m2026-02-10T06:40:52.692363Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Starting read loop for connection 13
+[2m2026-02-10T06:40:52.809710Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Connection 13 closed
+[2m2026-02-10T06:40:52.815269Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Read loop ended for connection 13
+[2m2026-02-10T06:40:52.815292Z[0m [34mDEBUG[0m [2mnostr_relay::net::connection[0m[2m:[0m Writer thread ended for conn 13
+[2m2026-02-10T06:41:29.089640Z[0m [32m INFO[0m [2mnostr_relay::net::listener[0m[2m:[0m New connection from 127.0.0.1:53122
+[2m2026-02-10T06:41:29.095887Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Starting read loop for connection 14
+[2m2026-02-10T06:41:29.101280Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Connection 14 closed
+[2m2026-02-10T06:41:29.106713Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Read loop ended for connection 14
+[2m2026-02-10T06:41:29.106762Z[0m [34mDEBUG[0m [2mnostr_relay::net::connection[0m[2m:[0m Writer thread ended for conn 14
+[2m2026-02-10T06:41:29.128334Z[0m [32m INFO[0m [2mnostr_relay::net::listener[0m[2m:[0m New connection from 127.0.0.1:53125
+[2m2026-02-10T06:41:29.134868Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Starting read loop for connection 15
+[2m2026-02-10T06:41:29.140749Z[0m [34mDEBUG[0m [2mnostr_relay::worker::broadcaster[0m[2m:[0m Subscribe conn=15 sub_id=sub1
+[2m2026-02-10T06:41:29.146612Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Connection 15 closed
+[2m2026-02-10T06:41:29.152404Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Read loop ended for connection 15
+[2m2026-02-10T06:41:29.152413Z[0m [34mDEBUG[0m [2mnostr_relay::net::connection[0m[2m:[0m Writer thread ended for conn 15
+[2m2026-02-10T06:41:29.330078Z[0m [32m INFO[0m [2mnostr_relay::net::listener[0m[2m:[0m New connection from 127.0.0.1:53128
+[2m2026-02-10T06:41:29.339823Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Starting read loop for connection 16
+[2m2026-02-10T06:41:29.350111Z[0m [32m INFO[0m [2mnostr_relay::net::listener[0m[2m:[0m New connection from 127.0.0.1:53129
+[2m2026-02-10T06:41:29.356658Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Starting read loop for connection 17
+[2m2026-02-10T06:41:29.357099Z[0m [34mDEBUG[0m [2mnostr_relay::worker::broadcaster[0m[2m:[0m Subscribe conn=16 sub_id=sub1
+[2m2026-02-10T06:41:29.607581Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Connection 17 closed
+[2m2026-02-10T06:41:29.614244Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Read loop ended for connection 17
+[2m2026-02-10T06:41:29.614268Z[0m [34mDEBUG[0m [2mnostr_relay::net::connection[0m[2m:[0m Writer thread ended for conn 17
+[2m2026-02-10T06:41:29.629813Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Connection 16 closed
+[2m2026-02-10T06:41:29.635824Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Read loop ended for connection 16
+[2m2026-02-10T06:41:29.635834Z[0m [34mDEBUG[0m [2mnostr_relay::net::connection[0m[2m:[0m Writer thread ended for conn 16
+[2m2026-02-10T06:41:30.050919Z[0m [32m INFO[0m [2mnostr_relay::net::listener[0m[2m:[0m New connection from 127.0.0.1:53133
+[2m2026-02-10T06:41:30.059852Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Starting read loop for connection 18
+[2m2026-02-10T06:41:30.065655Z[0m [34mDEBUG[0m [2mnostr_relay::worker::broadcaster[0m[2m:[0m Subscribe conn=18 sub_id=sub
+[2m2026-02-10T06:41:30.314857Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Connection 18 closed
+[2m2026-02-10T06:41:30.321874Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Read loop ended for connection 18
+[2m2026-02-10T06:41:30.321899Z[0m [34mDEBUG[0m [2mnostr_relay::net::connection[0m[2m:[0m Writer thread ended for conn 18
+[2m2026-02-10T06:41:30.670385Z[0m [32m INFO[0m [2mnostr_relay::net::listener[0m[2m:[0m New connection from 127.0.0.1:53136
+[2m2026-02-10T06:41:30.676162Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Starting read loop for connection 19
+[2m2026-02-10T06:41:30.682597Z[0m [34mDEBUG[0m [2mnostr_relay::worker::broadcaster[0m[2m:[0m Subscribe conn=19 sub_id=sub
+[2m2026-02-10T06:41:30.936617Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Connection 19 closed
+[2m2026-02-10T06:41:30.944881Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Read loop ended for connection 19
+[2m2026-02-10T06:41:30.944901Z[0m [34mDEBUG[0m [2mnostr_relay::net::connection[0m[2m:[0m Writer thread ended for conn 19
+[2m2026-02-10T06:41:31.046261Z[0m [32m INFO[0m [2mnostr_relay::net::listener[0m[2m:[0m New connection from 127.0.0.1:53139
+[2m2026-02-10T06:41:31.052472Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Starting read loop for connection 20
+[2m2026-02-10T06:41:31.058466Z[0m [34mDEBUG[0m [2mnostr_relay::worker::broadcaster[0m[2m:[0m Subscribe conn=20 sub_id=sub1
+[2m2026-02-10T06:41:31.064650Z[0m [34mDEBUG[0m [2mnostr_relay::worker::broadcaster[0m[2m:[0m Unsubscribe conn=20 sub_id=sub1
+[2m2026-02-10T06:41:31.070658Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Connection 20 closed
+[2m2026-02-10T06:41:31.077508Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Read loop ended for connection 20
+[2m2026-02-10T06:41:31.077521Z[0m [34mDEBUG[0m [2mnostr_relay::net::connection[0m[2m:[0m Writer thread ended for conn 20
+[2m2026-02-10T06:41:31.095260Z[0m [32m INFO[0m [2mnostr_relay::net::listener[0m[2m:[0m New connection from 127.0.0.1:53142
+[2m2026-02-10T06:41:31.100905Z[0m [32m INFO[0m [2mnostr_relay::net::listener[0m[2m:[0m New connection from 127.0.0.1:53143
+[2m2026-02-10T06:41:31.101192Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Starting read loop for connection 21
+[2m2026-02-10T06:41:31.107144Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Starting read loop for connection 22
+[2m2026-02-10T06:41:31.111873Z[0m [34mDEBUG[0m [2mnostr_relay::worker::broadcaster[0m[2m:[0m Subscribe conn=21 sub_id=sub-0
+[2m2026-02-10T06:41:31.122732Z[0m [34mDEBUG[0m [2mnostr_relay::worker::broadcaster[0m[2m:[0m Subscribe conn=22 sub_id=sub-1
+[2m2026-02-10T06:41:31.731399Z[0m [32m INFO[0m [2mnostr_relay::net::listener[0m[2m:[0m New connection from 127.0.0.1:53145
+[2m2026-02-10T06:41:32.044491Z[0m [32m INFO[0m [2mnostr_relay::net::listener[0m[2m:[0m New connection from 127.0.0.1:53146
+[2m2026-02-10T06:41:32.044676Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Starting read loop for connection 23
+[2m2026-02-10T06:41:32.050607Z[0m [32m INFO[0m [2mnostr_relay::net::listener[0m[2m:[0m New connection from 127.0.0.1:53147
+[2m2026-02-10T06:41:32.050734Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Starting read loop for connection 24
+[2m2026-02-10T06:41:32.062628Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Starting read loop for connection 25
+[2m2026-02-10T06:41:32.280682Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Connection 23 closed
+[2m2026-02-10T06:41:32.287052Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Read loop ended for connection 23
+[2m2026-02-10T06:41:32.287064Z[0m [34mDEBUG[0m [2mnostr_relay::net::connection[0m[2m:[0m Writer thread ended for conn 23
+[2m2026-02-10T06:41:32.508014Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Connection 24 closed
+[2m2026-02-10T06:41:32.514772Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Read loop ended for connection 24
+[2m2026-02-10T06:41:32.514791Z[0m [34mDEBUG[0m [2mnostr_relay::net::connection[0m[2m:[0m Writer thread ended for conn 24
+[2m2026-02-10T06:41:32.746132Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Connection 25 closed
+[2m2026-02-10T06:41:32.752862Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Read loop ended for connection 25
+[2m2026-02-10T06:41:32.752916Z[0m [34mDEBUG[0m [2mnostr_relay::net::connection[0m[2m:[0m Writer thread ended for conn 25
+[2m2026-02-10T06:41:32.808299Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Connection 21 closed
+[2m2026-02-10T06:41:32.808553Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Connection 22 closed
+[2m2026-02-10T06:41:32.815745Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Read loop ended for connection 21
+[2m2026-02-10T06:41:32.815771Z[0m [34mDEBUG[0m [2mnostr_relay::net::connection[0m[2m:[0m Writer thread ended for conn 21
+[2m2026-02-10T06:41:32.821052Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Read loop ended for connection 22
+[2m2026-02-10T06:41:32.821071Z[0m [34mDEBUG[0m [2mnostr_relay::net::connection[0m[2m:[0m Writer thread ended for conn 22
+[2m2026-02-10T06:41:33.511634Z[0m [32m INFO[0m [2mnostr_relay::net::listener[0m[2m:[0m New connection from 127.0.0.1:53152
+[2m2026-02-10T06:41:33.518384Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Starting read loop for connection 26
+[2m2026-02-10T06:41:33.750205Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Connection 26 closed
+[2m2026-02-10T06:41:33.755694Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Read loop ended for connection 26
+[2m2026-02-10T06:41:33.755714Z[0m [34mDEBUG[0m [2mnostr_relay::net::connection[0m[2m:[0m Writer thread ended for conn 26
+[2m2026-02-10T06:43:00.931165Z[0m [32m INFO[0m [2mnostr_relay::net::listener[0m[2m:[0m New connection from 127.0.0.1:53258
+[2m2026-02-10T06:43:00.938336Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Starting read loop for connection 27
+[2m2026-02-10T06:43:00.943848Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Connection 27 closed
+[2m2026-02-10T06:43:00.951873Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Read loop ended for connection 27
+[2m2026-02-10T06:43:00.951899Z[0m [34mDEBUG[0m [2mnostr_relay::net::connection[0m[2m:[0m Writer thread ended for conn 27
+[2m2026-02-10T06:43:00.980502Z[0m [32m INFO[0m [2mnostr_relay::net::listener[0m[2m:[0m New connection from 127.0.0.1:53262
+[2m2026-02-10T06:43:00.986163Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Starting read loop for connection 28
+[2m2026-02-10T06:43:00.991374Z[0m [34mDEBUG[0m [2mnostr_relay::worker::broadcaster[0m[2m:[0m Subscribe conn=28 sub_id=sub1
+[2m2026-02-10T06:43:00.996825Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Connection 28 closed
+[2m2026-02-10T06:43:01.001955Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Read loop ended for connection 28
+[2m2026-02-10T06:43:01.001966Z[0m [34mDEBUG[0m [2mnostr_relay::net::connection[0m[2m:[0m Writer thread ended for conn 28
+[2m2026-02-10T06:43:01.090853Z[0m [32m INFO[0m [2mnostr_relay::net::listener[0m[2m:[0m New connection from 127.0.0.1:53265
+[2m2026-02-10T06:43:01.096623Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Starting read loop for connection 29
+[2m2026-02-10T06:43:01.106648Z[0m [32m INFO[0m [2mnostr_relay::net::listener[0m[2m:[0m New connection from 127.0.0.1:53266
+[2m2026-02-10T06:43:01.112403Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Starting read loop for connection 30
+[2m2026-02-10T06:43:01.112486Z[0m [34mDEBUG[0m [2mnostr_relay::worker::broadcaster[0m[2m:[0m Subscribe conn=29 sub_id=sub1
+[2m2026-02-10T06:43:01.269116Z[0m [34mDEBUG[0m [2mnostr_relay::worker::processor[0m[2m:[0m Accepted event seq=18 id=7a802dd2f64b0a84199179020c26a8f867ae92f5f64a4a9f392b225747ae0915
+[2m2026-02-10T06:43:01.275067Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Connection 30 closed
+[2m2026-02-10T06:43:01.280445Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Read loop ended for connection 30
+[2m2026-02-10T06:43:01.280470Z[0m [34mDEBUG[0m [2mnostr_relay::net::connection[0m[2m:[0m Writer thread ended for conn 30
+[2m2026-02-10T06:43:01.291191Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Connection 29 closed
+[2m2026-02-10T06:43:01.296280Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Read loop ended for connection 29
+[2m2026-02-10T06:43:01.296306Z[0m [34mDEBUG[0m [2mnostr_relay::net::connection[0m[2m:[0m Writer thread ended for conn 29
+[2m2026-02-10T06:43:01.367410Z[0m [32m INFO[0m [2mnostr_relay::net::listener[0m[2m:[0m New connection from 127.0.0.1:53270
+[2m2026-02-10T06:43:01.373032Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Starting read loop for connection 31
+[2m2026-02-10T06:43:01.378309Z[0m [34mDEBUG[0m [2mnostr_relay::worker::broadcaster[0m[2m:[0m Subscribe conn=31 sub_id=sub
+[2m2026-02-10T06:43:01.533863Z[0m [34mDEBUG[0m [2mnostr_relay::worker::processor[0m[2m:[0m Accepted event seq=20 id=4bffd0f2f9adf2d764d8eff175e13bb20330460a5f417b4af78606ebc712b3a6
+[2m2026-02-10T06:43:01.693109Z[0m [34mDEBUG[0m [2mnostr_relay::worker::processor[0m[2m:[0m Accepted event seq=21 id=0e5103fd0445c38ee8c184f1af0d38eb53b7a3d6bb41df42f0832b1a964e26c9
+[2m2026-02-10T06:43:01.699269Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Connection 31 closed
+[2m2026-02-10T06:43:01.704316Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Read loop ended for connection 31
+[2m2026-02-10T06:43:01.704327Z[0m [34mDEBUG[0m [2mnostr_relay::net::connection[0m[2m:[0m Writer thread ended for conn 31
+[2m2026-02-10T06:43:01.884579Z[0m [32m INFO[0m [2mnostr_relay::net::listener[0m[2m:[0m New connection from 127.0.0.1:53273
+[2m2026-02-10T06:43:01.890206Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Starting read loop for connection 32
+[2m2026-02-10T06:43:01.895311Z[0m [34mDEBUG[0m [2mnostr_relay::worker::broadcaster[0m[2m:[0m Subscribe conn=32 sub_id=sub
+[2m2026-02-10T06:43:02.074223Z[0m [34mDEBUG[0m [2mnostr_relay::worker::processor[0m[2m:[0m Accepted event seq=23 id=ca0f717e637b7a243fcfdf5c9c8a821c950b1f448d6715be47efcdd9c2bcd167
+[2m2026-02-10T06:43:02.229015Z[0m [34mDEBUG[0m [2mnostr_relay::worker::processor[0m[2m:[0m Accepted event seq=24 id=4f6f8cbe7c218f748cf0a28da096f8c623e15f85b8f7982d8af8a184e333be15
+[2m2026-02-10T06:43:02.234921Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Connection 32 closed
+[2m2026-02-10T06:43:02.240204Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Read loop ended for connection 32
+[2m2026-02-10T06:43:02.240219Z[0m [34mDEBUG[0m [2mnostr_relay::net::connection[0m[2m:[0m Writer thread ended for conn 32
+[2m2026-02-10T06:43:02.267445Z[0m [32m INFO[0m [2mnostr_relay::net::listener[0m[2m:[0m New connection from 127.0.0.1:53276
+[2m2026-02-10T06:43:02.273140Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Starting read loop for connection 33
+[2m2026-02-10T06:43:02.278381Z[0m [34mDEBUG[0m [2mnostr_relay::worker::broadcaster[0m[2m:[0m Subscribe conn=33 sub_id=sub1
+[2m2026-02-10T06:43:02.283896Z[0m [34mDEBUG[0m [2mnostr_relay::worker::broadcaster[0m[2m:[0m Unsubscribe conn=33 sub_id=sub1
+[2m2026-02-10T06:43:02.289321Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Connection 33 closed
+[2m2026-02-10T06:43:02.294418Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Read loop ended for connection 33
+[2m2026-02-10T06:43:02.294442Z[0m [34mDEBUG[0m [2mnostr_relay::net::connection[0m[2m:[0m Writer thread ended for conn 33
+[2m2026-02-10T06:43:02.315681Z[0m [32m INFO[0m [2mnostr_relay::net::listener[0m[2m:[0m New connection from 127.0.0.1:53279
+[2m2026-02-10T06:43:02.321630Z[0m [32m INFO[0m [2mnostr_relay::net::listener[0m[2m:[0m New connection from 127.0.0.1:53280
+[2m2026-02-10T06:43:02.321789Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Starting read loop for connection 34
+[2m2026-02-10T06:43:02.327470Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Starting read loop for connection 35
+[2m2026-02-10T06:43:02.332935Z[0m [34mDEBUG[0m [2mnostr_relay::worker::broadcaster[0m[2m:[0m Subscribe conn=34 sub_id=sub-0
+[2m2026-02-10T06:43:02.348840Z[0m [34mDEBUG[0m [2mnostr_relay::worker::broadcaster[0m[2m:[0m Subscribe conn=35 sub_id=sub-1
+[2m2026-02-10T06:43:02.909153Z[0m [32m INFO[0m [2mnostr_relay::net::listener[0m[2m:[0m New connection from 127.0.0.1:53281
+[2m2026-02-10T06:43:03.070830Z[0m [32m INFO[0m [2mnostr_relay::net::listener[0m[2m:[0m New connection from 127.0.0.1:53282
+[2m2026-02-10T06:43:03.071143Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Starting read loop for connection 36
+[2m2026-02-10T06:43:03.076807Z[0m [32m INFO[0m [2mnostr_relay::net::listener[0m[2m:[0m New connection from 127.0.0.1:53283
+[2m2026-02-10T06:43:03.077020Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Starting read loop for connection 37
+[2m2026-02-10T06:43:03.092762Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Starting read loop for connection 38
+[2m2026-02-10T06:43:03.316229Z[0m [34mDEBUG[0m [2mnostr_relay::worker::processor[0m[2m:[0m Accepted event seq=29 id=d0fca81e9400d72eab56c27b22f8ead073957369312463d55e34ca6c851da083
+[2m2026-02-10T06:43:03.534598Z[0m [34mDEBUG[0m [2mnostr_relay::worker::processor[0m[2m:[0m Accepted event seq=30 id=31fa1e60b7c4809de802c6780d3b528f143f732c34fd37d48acac81aaf361ed5
+[2m2026-02-10T06:43:03.704229Z[0m [34mDEBUG[0m [2mnostr_relay::worker::processor[0m[2m:[0m Accepted event seq=31 id=d9dc638447eacda427978a3e185a2e0504575bf4b82c93b31453293088e08aa8
+[2m2026-02-10T06:43:03.919589Z[0m [34mDEBUG[0m [2mnostr_relay::worker::processor[0m[2m:[0m Accepted event seq=32 id=df461ba713662f72d7f309ad75bc8aa2d964ea0b31216a731800e3e5aa3c3f67
+[2m2026-02-10T06:43:04.120432Z[0m [34mDEBUG[0m [2mnostr_relay::worker::processor[0m[2m:[0m Accepted event seq=33 id=c5667d0932168d179516003c77a269739cffba90ea259749749a1d9b6ef8d86b
+[2m2026-02-10T06:43:04.327981Z[0m [34mDEBUG[0m [2mnostr_relay::worker::processor[0m[2m:[0m Accepted event seq=34 id=311e7958ee8bc610d1f5b0a216450900d5b85bb6216b629c363027342a29875e
+[2m2026-02-10T06:43:04.490218Z[0m [34mDEBUG[0m [2mnostr_relay::worker::processor[0m[2m:[0m Accepted event seq=35 id=99910b8710f98d67ae9baa78be4562853f79cbe1d9d18b231b65a6b85cec961a
+[2m2026-02-10T06:43:04.640426Z[0m [34mDEBUG[0m [2mnostr_relay::worker::processor[0m[2m:[0m Accepted event seq=36 id=5e906eaf3100407d103ef28484dba10053a1ab07b72820416a5f2a5eac56135a
+[2m2026-02-10T06:43:04.806039Z[0m [34mDEBUG[0m [2mnostr_relay::worker::processor[0m[2m:[0m Accepted event seq=37 id=a54dd502a417df544a5197b5eb6257c569c55cf10e7bfc5cbdce7f10ed0de23b
+[2m2026-02-10T06:43:05.001898Z[0m [34mDEBUG[0m [2mnostr_relay::worker::processor[0m[2m:[0m Accepted event seq=38 id=5223d3f37908805b599b04b631a6f49e93c78bbacff51870dfcc30064a26eee6
+[2m2026-02-10T06:43:05.177487Z[0m [34mDEBUG[0m [2mnostr_relay::worker::processor[0m[2m:[0m Accepted event seq=39 id=68d62db125c4b44d7e910b330f3c557cccb05f620b2031856c1d39ec6db9c238
+[2m2026-02-10T06:43:05.346482Z[0m [34mDEBUG[0m [2mnostr_relay::worker::processor[0m[2m:[0m Accepted event seq=40 id=fbc0cf35e67c0723626e5466b9bbd5e5171f3b9d063699aa6b21d9018e8ca8fe
+[2m2026-02-10T06:43:05.500722Z[0m [34mDEBUG[0m [2mnostr_relay::worker::processor[0m[2m:[0m Accepted event seq=41 id=a60b8cc84903c10d8d19b73fd41708f07c1f7285c3d43c9f96707bd8cc5fb940
+[2m2026-02-10T06:43:05.681150Z[0m [34mDEBUG[0m [2mnostr_relay::worker::processor[0m[2m:[0m Accepted event seq=42 id=92ba4c680b633f5b6fc4e07fa699d301e1c176282872a48c31a4f0b8e4569f40
+[2m2026-02-10T06:43:05.828639Z[0m [34mDEBUG[0m [2mnostr_relay::worker::processor[0m[2m:[0m Accepted event seq=43 id=49d4b601b8e4a11e075a881915ba6db647780d89d2cb2047791b4e2d261ecf19
+[2m2026-02-10T06:43:05.829061Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Connection 36 closed
+[2m2026-02-10T06:43:05.835096Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Connection 34 closed
+[2m2026-02-10T06:43:05.835266Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Connection 35 closed
+[2m2026-02-10T06:43:05.839739Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Read loop ended for connection 36
+[2m2026-02-10T06:43:05.839752Z[0m [34mDEBUG[0m [2mnostr_relay::net::connection[0m[2m:[0m Writer thread ended for conn 36
+[2m2026-02-10T06:43:05.844813Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Read loop ended for connection 34
+[2m2026-02-10T06:43:05.844834Z[0m [34mDEBUG[0m [2mnostr_relay::net::connection[0m[2m:[0m Writer thread ended for conn 34
+[2m2026-02-10T06:43:05.849999Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Read loop ended for connection 35
+[2m2026-02-10T06:43:05.850023Z[0m [34mDEBUG[0m [2mnostr_relay::net::connection[0m[2m:[0m Writer thread ended for conn 35
+[2m2026-02-10T06:43:05.881325Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Connection 37 closed
+[2m2026-02-10T06:43:05.888911Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Read loop ended for connection 37
+[2m2026-02-10T06:43:05.888930Z[0m [34mDEBUG[0m [2mnostr_relay::net::connection[0m[2m:[0m Writer thread ended for conn 37
+[2m2026-02-10T06:43:05.891001Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Connection 38 closed
+[2m2026-02-10T06:43:05.904524Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Read loop ended for connection 38
+[2m2026-02-10T06:43:05.904538Z[0m [34mDEBUG[0m [2mnostr_relay::net::connection[0m[2m:[0m Writer thread ended for conn 38
+[2m2026-02-10T06:43:06.186070Z[0m [32m INFO[0m [2mnostr_relay::net::listener[0m[2m:[0m New connection from 127.0.0.1:53288
+[2m2026-02-10T06:43:06.192548Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Starting read loop for connection 39
+[2m2026-02-10T06:43:06.197979Z[0m [34mDEBUG[0m [2mnostr_relay::worker::processor[0m[2m:[0m Accepted event seq=44 id=43e13f10936b67fc41018d1b7790b04d70cda49df2e7370c5ae7707a4fad98c5
+[2m2026-02-10T06:43:06.203625Z[0m [34mDEBUG[0m [2mnostr_relay::worker::processor[0m[2m:[0m Duplicate event: 43e13f10936b67fc41018d1b7790b04d70cda49df2e7370c5ae7707a4fad98c5
+[2m2026-02-10T06:43:06.209018Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Connection 39 closed
+[2m2026-02-10T06:43:06.214060Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Read loop ended for connection 39
+[2m2026-02-10T06:43:06.214070Z[0m [34mDEBUG[0m [2mnostr_relay::net::connection[0m[2m:[0m Writer thread ended for conn 39
+[2m2026-02-10T06:43:06.298727Z[0m [32m INFO[0m [2mnostr_relay::net::listener[0m[2m:[0m New connection from 127.0.0.1:53292
+[2m2026-02-10T06:43:06.304853Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Starting read loop for connection 40
+[2m2026-02-10T06:43:06.455841Z[0m [34mDEBUG[0m [2mnostr_relay::worker::processor[0m[2m:[0m Accepted event seq=46 id=99c592ad12fb337bee68bc037a1faa4316d1598384e499d47cf5443b0a2414b1
+[2m2026-02-10T06:43:06.603044Z[0m [34mDEBUG[0m [2mnostr_relay::worker::processor[0m[2m:[0m Accepted event seq=47 id=7cc3a7735f9db5cac4f4bd24e88cfb908d55d3bf250fedc20dc42551ff8beb3e
+[2m2026-02-10T06:43:06.739206Z[0m [34mDEBUG[0m [2mnostr_relay::worker::processor[0m[2m:[0m Accepted event seq=48 id=badc96516e4757e0bdab6e3cd8c68fb574848a48f5cbb8f56a067a33f5f3ca38
+[2m2026-02-10T06:43:06.744938Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Connection 40 closed
+[2m2026-02-10T06:43:06.750297Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Read loop ended for connection 40
+[2m2026-02-10T06:43:06.750303Z[0m [34mDEBUG[0m [2mnostr_relay::net::connection[0m[2m:[0m Writer thread ended for conn 40
+[2m2026-02-10T06:43:06.772615Z[0m [32m INFO[0m [2mnostr_relay::net::listener[0m[2m:[0m New connection from 127.0.0.1:53294
+[2m2026-02-10T06:43:06.778854Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Starting read loop for connection 41
+[2m2026-02-10T06:43:06.784185Z[0m [34mDEBUG[0m [2mnostr_relay::worker::broadcaster[0m[2m:[0m Subscribe conn=41 sub_id=hist
+[2m2026-02-10T06:43:06.789908Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Connection 41 closed
+[2m2026-02-10T06:43:06.795047Z[0m [34mDEBUG[0m [2mnostr_relay::net::listener[0m[2m:[0m Read loop ended for connection 41
+[2m2026-02-10T06:43:06.795060Z[0m [34mDEBUG[0m [2mnostr_relay::net::connection[0m[2m:[0m Writer thread ended for conn 41
